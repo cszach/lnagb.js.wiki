@@ -101,8 +101,8 @@ are pages being worked on and have not yet finished.
 
 #### lnagb.js
 
-How to download lnagb.js  
-How to load lnagb.js  
+[How to download lnagb.js](./How-to-download-lnagb.js)  
+[How to load lnagb.js](./How-to-load-lnagb.js)  
 Setting up for a Node project  
 How to build lnagb.js manually
 

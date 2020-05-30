@@ -25,11 +25,21 @@ wget https://vecma-org.github.io/lnagb.js/builds/lnagb.js
 ## Manually build lnagb.js
 
 You can clone the repository, `cd` into it, and execute `npm run` to build
-lnagb.js from the source code. More detailed instructions
-[here](https://github.com/vecma-org/lnagb.js/wiki/How-to-build-lnagb.js-manually).
+lnagb.js from the source code. More detailed instructions [here][build].
 
 ## When will lnagb.js be released?
 
 This is hard to tell, but it will be released as soon as possible. Once a
 release has been created, it will be available on GitHub (in the _Releases_
 section) and possibly NPM, too, so stay tuned. :sunglasses:
+
+## What's next?
+
+- You've downloaded lnagb.js, so now it's a good time to know how to [import it
+  in your project](./How-to-load-lnagb.js)
+- Need to manually build lnagb.js? See the instructions [here][build]
+- Have lnagb.js loaded but don't know how to use it? The [_Getting
+  Started_](https://vecma-org.github.io/lnagb.js/getting-started) guide has your
+  back!
+
+[build]: https://github.com/vecma-org/lnagb.js/wiki/How-to-build-lnagb.js-manually
