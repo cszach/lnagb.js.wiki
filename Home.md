@@ -11,8 +11,8 @@ purposes: you are encouraged to read the code and/or read articles on the
 [website][web] or in this wiki to learn something new. And, you've just reached
 its wiki's home page!
 
-This page is only the beginning; scroll down for a full list of pages in this
-wiki.
+This page is only the beginning; scroll down (or click
+[here](#pages-in-this-wiki)) for a full list of pages in this wiki.
 
 ## What is lnagb.js?
 
