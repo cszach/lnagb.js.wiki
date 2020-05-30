@@ -15,17 +15,17 @@ way.
 
 ```html
 <html>
-	<head>
-		...
-	</head>
-	<body>
-		...
+    <head>
+        ...
+    </head>
+    <body>
+        ...
 
-		<script src="https://vecma-org.github.io/lnagb.js/builds/lnagb.js"></script>
-		<script>
-			...
-		</script>
-	</body>
+        <script src="https://vecma-org.github.io/lnagb.js/builds/lnagb.js"></script>
+        <script>
+            ...
+        </script>
+    </body>
 </html>
 ```
 
@@ -64,6 +64,6 @@ scripts that use lnagb.js.
 
 ```html
 <script type="module">
-	import * as lnagbjs from 'https://vecma-org.github.io/lnagb.js/builds/lnagb.esm.js';
+    import * as lnagbjs from 'https://vecma-org.github.io/lnagb.js/builds/lnagb.esm.js';
 </script>
 ```
