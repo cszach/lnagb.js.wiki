@@ -7,12 +7,26 @@
 **lnagb.js** is a project started by Nguyen Hoang Duong
 ([@you-create](https://github.com/you-create)) in order to learn how Linear
 Algebra can be programmed into code. It is primarily meant for educational
-purposes: you are encouraged to read the code and/or read articles on the
-[website][web] or in this wiki to learn something new. And, you've just reached
-its wiki's home page!
+purposes: you are encouraged to read the code as well as the articles on the
+[website][web] and in this wiki to learn new things.
 
-This page is only the beginning; scroll down (or click
-[here](#pages-in-this-wiki)) for a full list of pages in this wiki.
+This page is the Home page of the lnagb.js wiki, and it is only the beginning;
+scroll down (or click [here](#pages-in-this-wiki)) for a full list of pages in
+this wiki. The list is also in the sidebar on the right. :point_right:
+
+## Table of Content
+
+1. [What is lnagb.js?](#what-is-lnagbjs)
+2. [How do the wiki and the website differ?](#how-do-the-wiki-and-the-website-differ)
+	- [Still don't know where to go?](#still-dont-know-where-to-go)
+3. [Pages in this wiki](#pages-in-this-wiki)
+	1. [Download and Installation](#download-and-installation)
+		- [lnagb.js](#lnagbjs)
+		- [Website, wiki & other resources](#website-wiki-other-resources)
+	2. [Examples](#examples)
+	3. [How lnagb.js works](#how-lnagbjs-works)
+	4. [Development](#development)
+	5. [Others](#others)
 
 ## What is lnagb.js?
 
