@@ -36,8 +36,8 @@ section) and possibly NPM, too, so stay tuned. :sunglasses:
 ## What's next?
 
 - You've downloaded lnagb.js, so now it's a good time to know how to [import it
-  in your project](./How-to-load-lnagb.js)
-- Need to manually build lnagb.js? See the instructions [here][build]
+  in your project](./How-to-load-lnagb.js).
+- Need to manually build lnagb.js? See the instructions [here][build].
 - Have lnagb.js loaded but don't know how to use it? The [_Getting
   Started_](https://vecma-org.github.io/lnagb.js/getting-started) guide has your
   back!

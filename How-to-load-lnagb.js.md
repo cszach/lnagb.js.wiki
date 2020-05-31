@@ -65,5 +65,7 @@ scripts that use lnagb.js.
 ```html
 <script type="module">
     import * as lnagbjs from 'https://vecma-org.github.io/lnagb.js/builds/lnagb.esm.js';
+
+    // Start creating linear equations and solve them using matrices here...
 </script>
 ```
