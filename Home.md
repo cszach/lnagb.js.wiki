@@ -134,7 +134,8 @@ How to compile the documentation manually
 
 Developer's notebook  
 Git branches  
-Directory structure
+Directory structure  
+Difference between UMD and ESM
 
 ### Others
 
