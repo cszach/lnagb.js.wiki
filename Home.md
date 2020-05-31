@@ -22,7 +22,7 @@ this wiki. The list is also in the sidebar on the right. :point_right:
 3. [Pages in this wiki](#pages-in-this-wiki)
 	1. [Download and Installation](#download-and-installation)
 		- [lnagb.js](#lnagbjs)
-		- [Website, wiki & other resources](#website-wiki-other-resources)
+		- [Website, wiki & other resources](#website-wiki--other-resources)
 	2. [Examples](#examples)
 	3. [How lnagb.js works](#how-lnagbjs-works)
 	4. [Development](#development)
