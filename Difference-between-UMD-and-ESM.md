@@ -7,6 +7,8 @@ Terms
 
 First, let's make clear of some of the terms.
 
+> **TL;DR** A format is how a library gives out (or _exports_) its functions.
+
 lnagb.js is a large JavaScript program. Writing all the code in one file would
 make a mess. So, the code for lnagb.js is separated into multiple files, each
 file is called a _source file_. Collectively, these source files are referred to
@@ -15,7 +17,7 @@ as the _source code_ of lnagb.js.
 When a library is given out for other coders to use, it is usually given in one
 single file. Thus, there must be a way to join all the small source files into
 one single file. The process is called _building_ (e.g. build the program), and
-the single output file called a _build_. Throughout this wiki, a _build_ may
+the single output file is called a _build_. Throughout this wiki, a _build_ may
 also be called _compiled file_, _compiled library_, or _library file_.
 
 A library has functions. The functions that library users can use are called
@@ -93,8 +95,8 @@ a();
 b();
 ```
 
-ESM and IIFE are 2 standard ("official") methods of exporting functions. ESM has
-numerous advantages over IIFE:
+ESM and IIFE are 2 standard ("official", or native) methods of exporting
+functions. ESM has several advantages over IIFE:
 
 1. ESM allows you to use imported functions with different names of your choice.
 
@@ -118,7 +120,7 @@ a();
    loading the libraries with `script` tags in HTML.
 
 In the recent years, more JavaScript developers have moved from using IIFE to
-ESM for all of the advantages ESM has.
+ESM for all of the advantages ESM brings.
 
 Formats used for lnagb.js
 -------------------------
