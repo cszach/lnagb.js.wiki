@@ -60,7 +60,7 @@ exports.a = a;
 exports.b = b;
 ```
 
-And **AMD** is another format for library loaders like RequireJS.
+And **AMD** is a format for library loaders like RequireJS.
 
 Because UMD is IIFE, CommonJS, and AMD all in one, a library in UMD can be
 loaded in the web browser, can be loaded in Node.js scripts, can be imported
@@ -125,9 +125,5 @@ Formats used for lnagb.js
 
 lnagb.js is built into 2 formats, UMD and ESM. It is up to you to decide which
 one to use, but I encourage you to try both if you have not done so already, and
-use the one that you think is better.
-
-Remember that what environment you are coding in has something to do with what
-format to choose. If you are running your JavaScript code in the web browesr,
-you can choose either UMD or ESM, but if you are running in a Node script, you
-must use UMD.
+use the one that you think is better. In this project, library files ending with
+`.js` are in UMD and those ending with `.esm.js` are in ESM.
