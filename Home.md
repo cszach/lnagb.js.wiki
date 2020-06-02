@@ -136,7 +136,7 @@ Components of lnagb.js
 Developer's notebook  
 Git branches  
 Directory structure  
-Difference between UMD and ESM
+[Difference between UMD and ESM](./Difference-between-UMD-and-ESM.md)
 
 ### Others
 
