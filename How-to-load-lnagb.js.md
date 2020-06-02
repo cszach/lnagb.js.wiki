@@ -1,14 +1,13 @@
-lnagb.js is distributed in 2 formats:
-<abbr title="Universal Module Definition">UMD</abbr> and
-<abbr title="ECMAScript Module">ESM</abbr>. UMD is a format that you can load in
-the web browser or Node projects, whereas ESM files are loaded using the
-JavaScript `import` statement.
+lnagb.js is distributed in 2 formats: UMD and ESM. If you are new to JavaScript
+or not familiar with ES modules, you should take the UMD format. Among the
+lnagb.js builds, files ending with `.js` are in UMD and files ending with
+`.esm.js` are ESM.
 
-If you are new to JavaScript or not familiar with ES modules, you should take
-the UMD format. Among the lnagb.js builds, files ending with `.js` are in UMD
-and files ending with `.esm.js` are ESM.
+Don't know what UMD and ESM are?
+See [this wiki page](./Difference-between-UMD-and-ESM).
 
-## Importing in HTML
+Importing in HTML (UMD)
+-----------------------
 
 Using the HTML `script` tag, you can import lnagb.js in the most traditional
 way.
@@ -29,7 +28,8 @@ way.
 </html>
 ```
 
-## Using lnagb.js in Node.js
+Using lnagb.js in Node.js (UMD)
+-------------------------------
 
 The UMD-formatted lnagb.js file can be loaded in a Node.js script using
 `require`. The argument should be the path to the file. For example, if the file
@@ -39,7 +39,8 @@ is placed in `./lib/`, you can import it in your Node.js script with...
 const lnagbjs = require( './lib/lnagb.js' );
 ```
 
-## Importing lnagb.js as an ES module
+Importing lnagb.js as an ES module (ESM)
+----------------------------------------
 
 ES modules are loaded in JavaScript source files using the JavaScript `import`
 statement.
