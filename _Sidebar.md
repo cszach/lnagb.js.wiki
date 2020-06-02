@@ -15,11 +15,22 @@ How to compile the documentation manually
 
 ## Examples
 
+Loading lnagb.js  
+Linear equations & systems of linear equations  
+Matrices  
+Matrix transformations with three.js  
+Visualizing vectors with three.js
+
 ## How lnagb.js works
+
+How lnagb.js encodes linear equations & systems of linear equations  
+How lnagb.js encodes matrices  
+How lnagb.js encodes vectors
 
 ## Development
 
 Components of lnagb.js  
+Workflow  
 Developer's notebook  
 Git branches  
 Directory structure  
