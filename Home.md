@@ -118,7 +118,7 @@ are pages being worked on and have not yet finished.
 [How to download lnagb.js](./How-to-download-lnagb.js)  
 [How to load lnagb.js](./How-to-load-lnagb.js)  
 [Setting up for a Node project](./Setting-up-for-a-Node-project)  
-How to build lnagb.js manually
+[How to build lnagb.js manually](./How-to-build-lnagb.js-manually)
 
 #### Website, wiki & other resources
 
@@ -132,6 +132,7 @@ How to compile the documentation manually
 
 ### Development
 
+Components of lnagb.js  
 Developer's notebook  
 Git branches  
 Directory structure  
