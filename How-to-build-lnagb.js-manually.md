@@ -67,7 +67,7 @@ Custom builds
 
 You can customize your lnagb.js builds to include just what you need.
 
-This project uses [rollup][2] to build lnagb.js. Basically, it combines all the
+This project uses [Rollup][2] to build lnagb.js. Basically, it combines all the
 source files of lnagb.js into one single file. If you've run `npm install`, you
 have installed it (locally), so you don't have to install anything extra.
 
@@ -99,7 +99,7 @@ Using `export` is very simple and straightforward. You can just look at the
 example and figure out how it works, but search on the Web in case you still
 don't.
 
-Now that we have the JavaScript file set, it's time to use rollup.js to build!
+Now that we have the JavaScript file set, it's time to use Rollup to build!
 
 ```shell
 npx rollup -f umd -n lnagbjs -o build/myCustomBuild.js myCustomBuild.js
