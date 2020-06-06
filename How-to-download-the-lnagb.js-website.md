@@ -42,7 +42,7 @@ bundle exec jekyll serve
 ```
 
 ...and then go to <http://localhost:4000> in your web browser. You will see the
-website running fresh!
+website running fresh! :sunglasses:
 
 > **Note**: All of the information above is also in the `README.md` file in the
 > `gh-pages` branch.
