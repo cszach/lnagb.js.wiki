@@ -122,7 +122,7 @@ are pages being worked on and have not yet finished.
 
 #### Website, wiki & other resources
 
-How to download the lnagb.js website  
+[How to download the lnagb.js website](./How-to-download-the-lnagb.js-website)  
 [How to download the lnagb.js wiki](./How-to-download-the-lnagb.js-wiki)  
 How to compile the documentation manually
 
