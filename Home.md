@@ -124,7 +124,7 @@ are pages being worked on and have not yet finished.
 
 [How to download the lnagb.js website](./How-to-download-the-lnagb.js-website)  
 [How to download the lnagb.js wiki](./How-to-download-the-lnagb.js-wiki)  
-How to compile the documentation manually
+[How to compile the documentation manually](./How-to-compile-the-documentation-manually)
 
 ### Examples
 
