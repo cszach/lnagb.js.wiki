@@ -142,7 +142,7 @@ How lnagb.js encodes vectors
 
 ### Development
 
-Components of lnagb.js  
+[Components of lnagb.js](./Components-of-lnagb.js.md)  
 Workflow  
 Developer's notebook  
 Git branches  
