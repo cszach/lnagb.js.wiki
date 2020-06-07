@@ -29,12 +29,12 @@ How lnagb.js encodes vectors
 
 ## Development
 
-[Components of lnagb.js](./Components-of-lnagb.js.md)  
+[Components of lnagb.js](./Components-of-lnagb.js)  
 Workflow  
 Developer's notebook  
 Git branches  
 Directory structure  
-[Difference between UMD and ESM](./Difference-between-UMD-and-ESM.md)
+[Difference between UMD and ESM](./Difference-between-UMD-and-ESM)
 
 ## Others
 
