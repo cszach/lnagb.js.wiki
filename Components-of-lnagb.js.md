@@ -1,29 +1,34 @@
-lnagb.js encodes quantities in Linear Algebra, and currently these quantities
-are grouped into 3 main components:
+lnagb.js is object-oriented and uses a modular approach, which means it is
+essentially a bunch of modules. Each module packs a class that encodes a linear
+algebra quantity (such as 3 x 3 matrices, linear systems, or vectors of any
+sizes).
 
-1. **Algebra**: Plain mathematical operations (such as linear combination) and
-   the foundation of Linear Algebra (such as linear equations and systems of
-   linear equations).
-2. **Matrices**: Different types of matrices, including generic matrices, square
-   matrices, zero matrices, augmented matrices, etc.
-3. **Vectors**: Vectors in various types.
+To represent modules, lnagb.js uses [ESM](Difference-between-UMD-and-ESM#esm) as
+its code format. Each module is then, technically, an ESM module. Every module
+contains only one class and has the same name as that class (e.g. the module
+_Matrix_ contains the class `Matrix`, the module _Vector4_ contains the class
+`Vector4`, and so on). Most of lnagb.js's modules are grouped into the 3 big
+modules, which are:
 
-If you look into the source folder of lnagb.js (`src/`), you will see that there
-are 3 folders, each dedicated to each of the above components.
+- _Equations_, which contains modules that contain equation and linear system
+  classes;
+- _Matrices_, which contains modules that contain matrix classes; and
+- _Vectors_, which contains modules that contain vector classes.
 
-Now, lnagb.js is a very object-oriented library. All quantities (such as
-vectors, matrices, and linear equations) are encoded using JavaScript classes.
-Each JavaScript source file typically defines only one class (e.g. `Matrix.js`
-in `src/matrices/`), but there are files that define multiple classes (e.g.
-`LinearEquations.js` in `src/algebra/`). [The
-documentation](https://vecma-org.github.io/lnagb.js/docs/) on the lnagb.js
-website provides a good overview of what classes are defined in each of the 3
-main components of lnagb.js, so visit it for more details. Another way is to
-look at each source file inside each folder of the components. At the bottom of
-each JavaScript file, you will see what classes are defined (and exported for
-reuse) in that file. For example, the following is from
-`src/algebra/LinearEquations.js`:
+The modules that are contained within any of these 3 big modules are then called
+the _sub-modules_ of that (big) module. In many contexts, we call a big module
+a _component_ of lnagb.js. The library also consists of modules that are not
+parts of any of the components (such as `Functions.js`).
 
-```javascript
-export { LinearEquation1, LinearEquation2, LinearEquation3 };
-```
+Looking into the `src/` folder which is where the source code of the lnagb.js
+JavaScript library is stored, we can see how JavaScript source files are
+organized to reflect the structure we have described. At the root of the `src/`
+directory is an `index.js` file which is itself an ESM module--the grand module
+that is the whole library. There are 3 directories, each for one of the 3
+components of lnagb.js. In each of these directories, there is an `index.js`
+file--again, being an ESM module--that lists (or _indexes_) the sub-modules of
+the respective component.
+
+Thus there is order, or hierarchy, in the lnagb.js library. The `index.js` file
+at the root of `src` points to the `index.js` of each of the component, and
+these `index.js` files then point to the sub-modules.
