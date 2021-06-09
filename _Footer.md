@@ -1,2 +1,2 @@
-Coded, documented, and built with :heart: from [you-create](https://github.com/you-create).  
-lnagb.js is a public domain and educational Linear Algebra JavaScript library.
+Built with :heart: from [you-create](https://github.com/you-create).  
+lnagb.js is on a mission to build a free, educational linear algebra ecosystem.
