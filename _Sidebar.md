@@ -2,39 +2,39 @@
 
 ### lnagb.js
 
-[How to download lnagb.js](./How-to-download-lnagb.js)  
-[How to load lnagb.js](./How-to-load-lnagb.js)  
-[Setting up for a Node project](./Setting-up-for-a-Node-project)  
-[How to build lnagb.js manually](./How-to-build-lnagb.js-manually)
+[How to download lnagb.js](How-to-download-lnagb.js)  
+[How to load lnagb.js](How-to-load-lnagb.js)  
+[Setting up for a Node project](Setting-up-for-a-Node-project)  
+[How to build lnagb.js manually](How-to-build-lnagb.js-manually)
 
 ### Website, wiki & other resources
 
-[How to download the lnagb.js website](./How-to-download-the-lnagb.js-website)  
-[How to download the lnagb.js wiki](./How-to-download-the-lnagb.js-wiki)  
-[How to compile the documentation manually](./How-to-compile-the-documentation-manually)
+[How to download the lnagb.js website](How-to-download-the-lnagb.js-website)  
+[How to download the lnagb.js wiki](How-to-download-the-lnagb.js-wiki)  
+[How to compile the documentation manually](How-to-compile-the-documentation-manually)
 
-## Examples
+## How lnagb.js encodes...
 
-Loading lnagb.js  
-Linear equations & systems of linear equations  
-Matrices  
-Matrix transformations with three.js  
-Visualizing vectors with three.js
+linear equations & linear systems  
+matrices  
+vectors  
 
-## How lnagb.js works
+## Development of the library
 
-How lnagb.js encodes linear equations & systems of linear equations  
-How lnagb.js encodes matrices  
-How lnagb.js encodes vectors
+### Introduction
 
-## Development
+[Components of lnagb.js](Components-of-lnagb.js)  
+[Git branches](Git-branches)  
+[Workflow](Workflow)  
+[Directory structure](Directory-structure)
 
-[Components of lnagb.js](./Components-of-lnagb.js)  
-[Git branches](./Git-branches)  
-[Workflow](./Workflow)  
-Developer's notebook  
-Directory structure  
-[Difference between UMD and ESM](./Difference-between-UMD-and-ESM)
+### API designs
+
+[Purposes of API designs](Purposes-of-API-designs)  
+[API design: Equations](API-design:-Equations)  
+[API design: Equations](API-design:-Equations)  
+[API design: Equations](API-design:-Equations)
+[Difference between UMD and ESM](Difference-between-UMD-and-ESM)
 
 ## Others
 
