@@ -17,7 +17,7 @@ _June 10, 2021_
 algebra, computer graphics, and the applications of linear algebra in computer
 graphics available for free to the mass public. Since 2019, I have invested most
 of my time as a developer into building a completely free, accessible, and
-educational linear algebra environment. Thanks a passion for computer science
+educational linear algebra environment. Thanks to a passion for computer science
 and explaining concepts in a simple language, as well as the opportunities I am
 fortunate to have had, I am still able to continue this project despite being
 the sole developer and contributor. It is my biggest project to date with the
