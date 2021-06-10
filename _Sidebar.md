@@ -1,6 +1,6 @@
-## Download and Installation
+## Download and installation
 
-### lnagb.js
+### Getting started
 
 [How to download lnagb.js](How-to-download-lnagb.js)  
 [How to load lnagb.js](How-to-load-lnagb.js)  
@@ -13,17 +13,19 @@
 [How to download the lnagb.js wiki](How-to-download-the-lnagb.js-wiki)  
 [How to compile the documentation manually](How-to-compile-the-documentation-manually)
 
-## How lnagb.js encodes...
+## How lnagb.js works
 
-linear equations & linear systems  
-matrices  
-vectors  
+How lnagb.js encodes equations  
+How lnagb.js encodes matrices  
+How lnagb.js encodes vectors
 
-## Development of the library
+## Development
 
 ### Introduction
 
+[The lnagb.js ecosystem](The-lnagb.js-ecosystem)  
 [Components of lnagb.js](Components-of-lnagb.js)  
+[Library formats](ESM-&-other-formats)  
 [Git branches](Git-branches)  
 [Workflow](Workflow)  
 [Directory structure](Directory-structure)
@@ -32,10 +34,5 @@ vectors
 
 [Purposes of API designs](Purposes-of-API-designs)  
 [API design: Equations](API-design:-Equations)  
-[API design: Equations](API-design:-Equations)  
-[API design: Equations](API-design:-Equations)
-[Difference between UMD and ESM](Difference-between-UMD-and-ESM)
-
-## Others
-
-Start coding Linear Algebra on your own!
+[API design: Matrices](API-design:-Matrices)  
+[API design: Vectors](API-design:-Vectors)
