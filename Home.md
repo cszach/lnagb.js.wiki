@@ -33,12 +33,12 @@ ECMAScript modules. I closely followed the 3D graphics JavaScript library
 algorithms from it. If you use three.js, you can see that a lot of lnagb.js's
 objects are actually compatible with three.js. Recently, the project detached
 from the three.js model, defined its own goals and priorities, and is about to
-undergo a second major API revamp. I also learned about unit testing and the
-different roles which are normally taken by multiple people in a project. While
-developing lnagb.js, I am simultaneously a developer, a writer, a designer, a
-planner, a marketer, a learner, and a mentor. 2 years of lnagb.js on and off
-have been a worthwhile journey packed with lessons and experience for me. GitHub
-doesn't show this, but there is a story behind every chunk of commits.
+undergo a [second major API revamp][5]. I also learned about unit testing and
+the different roles which are normally taken by multiple people in a project.
+While developing lnagb.js, I am simultaneously a developer, a writer, a planner,
+a designer, a marketer, a learner, and a mentor. 2 years of lnagb.js on and off
+have been a worthwhile journey packed with lessons and experience for me.
+GitHub doesn't show this, but there is a story behind every chunk of commits.
 
 I believe those are the intangible values that you will also receive from this
 project as a contributor, especially if you are still a student in an academic
@@ -53,6 +53,7 @@ issue on GitHub, or e-mail to <you_create@protonmail.com>.
 [2]: https://vecma-org.github.io
 [3]: https://github.com/vecma-org/lnagb.js/commit/ace22bfa753a24235892fc47010a3418a733b399
 [4]: https://threejs.org
+[5]: https://github.com/vecma-org/lnagb.js/milestone/1
 
 ## In this wiki
 
