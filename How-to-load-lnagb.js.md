@@ -1,16 +1,14 @@
-lnagb.js is distributed in 2 formats: UMD and ESM. If you are new to JavaScript
-or not familiar with ES modules, you should take the UMD format. Among the
-lnagb.js builds, files ending with `.js` are in UMD and files ending with
+lnagb.js is distributed in 2 formats: _UMD_ and _ESM_. If you are new to
+JavaScript or not familiar with ES modules, you should use the UMD format. Among
+the lnagb.js builds, files ending with `.cjs` are UMD and files ending with
 `.esm.js` are ESM.
 
-Don't know what UMD and ESM are?
-See [this wiki page](./Difference-between-UMD-and-ESM).
+Not sure what UMD and ESM are? See [_Library formats_](Library-formats).
 
-Importing in HTML (UMD)
------------------------
+In HTML
+-------
 
-Using the HTML `script` tag, you can import lnagb.js in the most traditional
-way.
+With the HTML `<script>` tag, you can load lnagb.js in the most classic way.
 
 ```html
 <html>
@@ -20,7 +18,7 @@ way.
     <body>
         ...
 
-        <script src="https://vecma-org.github.io/lnagb.js/builds/lnagb.js"></script>
+        <script src="https://vecma-org.github.io/lnagb.js/builds/lnagb.cjs"></script>
         <script>
             ...
         </script>
@@ -28,19 +26,19 @@ way.
 </html>
 ```
 
-Using lnagb.js in Node.js (UMD)
--------------------------------
+In Node.js
+----------
 
 The UMD-formatted lnagb.js file can be loaded in a Node.js script using
 `require`. The argument should be the path to the file. For example, if the file
-is placed in `./lib/`, you can import it in your Node.js script with...
+is placed in `./lib/`, you can import it in your Node.js program with...
 
 ```javascript
 const lnagbjs = require( './lib/lnagb.js' );
 ```
 
-Importing lnagb.js as an ES module (ESM)
-----------------------------------------
+Importing lnagb.js as an ES module
+----------------------------------
 
 ES modules are loaded in JavaScript source files using the JavaScript `import`
 statement.
@@ -67,6 +65,6 @@ scripts that use lnagb.js.
 <script type="module">
     import * as lnagbjs from 'https://vecma-org.github.io/lnagb.js/builds/lnagb.esm.js';
 
-    // Start creating linear equations and solve them using matrices here...
+    // Start creating linear equations and solving them using matrices here...
 </script>
 ```
