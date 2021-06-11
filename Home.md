@@ -92,7 +92,7 @@ How lnagb.js encodes vectors
 
 [The lnagb.js ecosystem](The-lnagb.js-ecosystem)  
 [Components of lnagb.js](Components-of-lnagb.js)  
-[Library formats](ESM-&-other-formats)  
+[Library formats](Library-formats)  
 [Git branches](Git-branches)  
 [Workflow](Workflow)  
 [Directory structure](Directory-structure)
