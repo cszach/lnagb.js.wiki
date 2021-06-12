@@ -3,12 +3,12 @@ essentially a bunch of modules. Each module packs a class that encodes a linear
 algebra quantity (such as 3 x 3 matrices, linear systems, or vectors of any
 sizes).
 
-To represent modules, lnagb.js uses [ESM](Difference-between-UMD-and-ESM#esm) as
-its code format. Each module is then, technically, an ESM module. Every module
-contains only one class and has the same name as that class (e.g. the module
-_Matrix_ contains the class `Matrix`, the module _Vector4_ contains the class
-`Vector4`, and so on). Most of lnagb.js's modules are grouped into the 3 big
-modules, which are:
+To represent modules, lnagb.js uses [ESM](Library-formats#esm) as its code
+format. Each module is then, technically, an ESM module. Every module contains
+only one class and has the same name as that class (e.g. the module _Matrix_
+contains the class `Matrix`, the module _Vector4_ contains the class `Vector4`,
+and so on). Most of lnagb.js's modules are grouped into the 3 big modules, which
+are:
 
 - _Equations_, which contains modules that contain equation and linear system
   classes;

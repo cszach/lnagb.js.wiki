@@ -31,7 +31,7 @@ In Node.js
 
 The UMD-formatted lnagb.js file can be loaded in a Node.js script using
 `require`. The argument should be the path to the file. For example, if the file
-is placed in `./lib/`, you can import it in your Node.js program with...
+is placed in `./lib`, you can import it in your Node.js program with...
 
 ```javascript
 const lnagbjs = require( './lib/lnagb.js' );
