@@ -1,6 +1,6 @@
 If you are here, you have probably heard that lnagb.js is distributed in 2
-formats: **UMD** (Universal Module Definition) and **ESM** (ECMAScript Module).
-But **what are they?**
+formats: UMD (Universal Module Definition) and ESM (ECMAScript Module). But what
+are they?
 
 What is a library?
 ------------------
@@ -12,8 +12,8 @@ the world. And so you put those functions in a library, just like how you would
 put donuts inside a box to send to your friends.
 
 Boxes can come in many types, each of them must be opened differently.
-Similarly, a library can come in one of the many types, or **_formats_**.
-Different formats must be opened, or _**import**ed_, differently. UMD and ESM
+Similarly, a library can come in one of the many types, or _formats_. For each
+format, we have a different way to open, or _import_, the library. UMD and ESM
 are apparently 2 of the possible formats for a library. But before we discuss
 about them, let's consider the IIFE format.
 
