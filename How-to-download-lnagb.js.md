@@ -10,15 +10,15 @@ of the difference between UMD and ESM, read [this wiki page](Library-formats).
 
 In your web browser, go to one of these links:
 
-- <https://vecma-org.github.io/lnagb.js/builds/lnagb.cjs> (UMD format)
-- <https://vecma-org.github.io/lnagb.js/builds/lnagb.esm.js> (ESM format)
+- <https://cgcentral.github.io/lnagb.js/builds/lnagb.cjs> (UMD format)
+- <https://cgcentral.github.io/lnagb.js/builds/lnagb.esm.js> (ESM format)
 
 If the download does not start automatically, right click and select _Save Page
 As..._ in the context menu or use the keyboard shortcut _Ctrl + S_.
 
 ## Visit the _Builds_
 
-The [**Builds**](https://vecma-org.github.io/lnagb.js/builds) page on the
+The [**Builds**](https://cgcentral.github.io/lnagb.js/builds) page on the
 lnagb.js website lists links to the compiled library file as well as individual
 components'. You might want to bookmark the page.
 
@@ -27,8 +27,8 @@ components'. You might want to bookmark the page.
 You can download the lnagb.js library using `wget` in the command line.
 
 ```shell
-wget https://vecma-org.github.io/lnagb.js/builds/lnagb.cjs
-wget https://vecma-org.github.io/lnagb.js/builds/lnagb.esm.js
+wget https://cgcentral.github.io/lnagb.js/builds/lnagb.cjs
+wget https://cgcentral.github.io/lnagb.js/builds/lnagb.esm.js
 ```
 
 ## Manually build lnagb.js

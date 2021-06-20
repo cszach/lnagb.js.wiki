@@ -13,16 +13,17 @@ place!** :raised_hands:
 _June 10, 2021_
 
 **lnagb.js** is the flagship project of the [Division of Linear Algebra][1] at
-[Vecma][2]. Vecma is on a mission to study and make our discoveries of linear
-algebra, computer graphics, and the applications of linear algebra in computer
-graphics available for free to the mass public. Since 2019, I have invested most
-of my time as a developer into building a completely free, accessible, and
-educational linear algebra environment. Thanks to a passion for computer science
-and explaining concepts in a simple language, as well as the opportunities I am
-fortunate to have had, I am still able to continue this project despite being
-the sole developer and contributor. It is my biggest project to date with the
-most commits (we recently reached 400 commits on June 6, 2021) and I don't think
-I will stop during my years ahead in university.
+the [Computer Graphics Central][2] (CGC). CGC is on a mission to study and make
+our discoveries of computer graphics and related subjects (such as linear
+algebra or artificial intelligence) available for free to the mass public. Since
+2019, I have invested most of my time as a developer into building a completely
+free, accessible, and educational linear algebra environment. Thanks to a
+passion for computer science and explaining concepts in a simple language, as
+well as the opportunities I am fortunate to have had, I am still able to
+continue this project despite being the sole developer and contributor. It is my
+biggest project to date with the most commits (we recently reached 400 commits
+on June 6, 2021) and I don't think I will stop during my years ahead in
+university.
 
 In many ways, I have learned so much from this project. I started lnagb.js after
 I had learned the basics of JavaScript, so it helped me solidify my knowledge
@@ -49,11 +50,11 @@ knowledge and experience that will serve you well. This entire wiki is dedicated
 to you. If it is not enough to answer your questions, you can always open a new
 issue on GitHub, or e-mail to <you_create@protonmail.com>.
 
-[1]: https://vecma-org.github.io/linearalgebra
-[2]: https://vecma-org.github.io
-[3]: https://github.com/vecma-org/lnagb.js/commit/ace22bfa753a24235892fc47010a3418a733b399
+[1]: https://cgcentral.github.io/linearalgebra
+[2]: https://cgcentral.github.io
+[3]: https://github.com/cgcentral/lnagb.js/commit/ace22bfa753a24235892fc47010a3418a733b399
 [4]: https://threejs.org
-[5]: https://github.com/vecma-org/lnagb.js/milestone/1
+[5]: https://github.com/cgcentral/lnagb.js/milestone/1
 
 ## In this wiki
 
