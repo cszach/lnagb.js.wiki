@@ -48,7 +48,7 @@ learning platform powered by the Web—which I am sure will benefit many student
 of linear algebra and computer science—but you will also get away with the
 knowledge and experience that will serve you well. This entire wiki is dedicated
 to you. If it is not enough to answer your questions, you can always open a new
-issue on GitHub, or e-mail to <you_create@protonmail.com>.
+issue on GitHub, or e-mail to <novakcgx@protonmail.com>.
 
 [1]: https://cgcentral.github.io/linearalgebra
 [2]: https://cgcentral.github.io
