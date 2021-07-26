@@ -8,14 +8,15 @@ linear algebra or algorithms. This wiki is for project collaborators and
 potential contributors. **If you want to help us, you have come to the right
 place!** :raised_hands:
 
-## Foreword
+Foreword
+--------
 
 _June 10, 2021_
 
-**lnagb.js** is the flagship project of the [Division of Linear Algebra][1] at
-the [Computer Graphics Central][2] (CGC). CGC is on a mission to study and make
-our discoveries of computer graphics and related subjects (such as linear
-algebra or artificial intelligence) available for free to the mass public. Since
+**lnagb.js** is the flagship project of the [Division of Mathematics][math] at
+the [Computer Graphics Central][cgc] (CGC). CGC is on a mission to study and
+make our discoveries of computer graphics and related subjects (such as linear
+algebra and artificial intelligence) available for free to everyone. Since
 2019, I have invested most of my time as a developer into building a completely
 free, accessible, and educational linear algebra environment. Thanks to a
 passion for computer science and explaining concepts in a simple language, as
@@ -28,18 +29,18 @@ university.
 In many ways, I have learned so much from this project. I started lnagb.js after
 I had learned the basics of JavaScript, so it helped me solidify my knowledge
 and put my skills into practice. Then I found out about ES6 and [rewrote the
-whole library][3] (which was only about 200 lines of code back then) to adopt
-ECMAScript modules. I closely followed the 3D graphics JavaScript library
-[three.js][4] as a model and learned about API naming, code structures, and
+whole library][rewrite] (which was only about 200 lines of code back then) to
+adopt ECMAScript modules. I closely followed the 3D graphics JavaScript library
+[three.js][three] as a model and learned about API naming, code structures, and
 algorithms from it. If you use three.js, you can see that a lot of lnagb.js's
 objects are actually compatible with three.js. Recently, the project detached
 from the three.js model, defined its own goals and priorities, and is about to
-undergo a [second major API revamp][5]. I also learned about unit testing and
-the different roles which are normally taken by multiple people in a project.
-While developing lnagb.js, I am simultaneously a developer, a writer, a planner,
-a designer, a marketer, a learner, and a mentor. 2 years of lnagb.js on and off
-have been a worthwhile journey packed with lessons and experience for me.
-GitHub doesn't show this, but there is a story behind every chunk of commits.
+undergo a [second major API revamp][revamp]. I also learned about unit testing
+and the different roles which are normally taken by multiple people in a
+project. While developing lnagb.js, I am simultaneously a developer, a writer, a 
+planner, a designer, a marketer, a learner, and a mentor. 2 years of lnagb.js on 
+and off have been a worthwhile journey packed with lessons and experience for
+me. GitHub doesn't show this, but there's a story behind every chunk of commits.
 
 I believe those are the intangible values that you will also receive from this
 project as a contributor, especially if you are still a student in an academic
@@ -50,11 +51,11 @@ knowledge and experience that will serve you well. This entire wiki is dedicated
 to you. If it is not enough to answer your questions, you can always open a new
 issue on GitHub, or e-mail to <novakcgx@protonmail.com>.
 
-[1]: https://cgcentral.github.io/linearalgebra
-[2]: https://cgcentral.github.io
-[3]: https://github.com/cgcentral/lnagb.js/commit/ace22bfa753a24235892fc47010a3418a733b399
-[4]: https://threejs.org
-[5]: https://github.com/cgcentral/lnagb.js/milestone/1
+[math]: https://cgcentral.github.io/mathematics
+[cgc]: https://cgcentral.github.io
+[rewrite]: https://github.com/cgcentral/lnagb.js/commit/ace22bfa753a24235892fc47010a3418a733b399
+[three]: https://threejs.org
+[revamp]: https://github.com/cgcentral/lnagb.js/milestone/1
 
 ## In this wiki
 
