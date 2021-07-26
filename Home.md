@@ -4,9 +4,17 @@
 
 **lnagb.js** is a free, accessible, and educational linear algebra environment
 for math students, computer science students, and everyone who wants to study
-linear algebra or algorithms. This wiki is for project collaborators and
-potential contributors. **If you want to help us, you have come to the right
-place!** :raised_hands:
+linear algebra or algorithms. **This wiki is intended for contributors**, but
+those who want to understand more are also welcomed. If you want to help us, you 
+have come to the right place! :raised_hands:
+
+**Before you read the wiki, it is important that you have read the
+[contributing guidelines][contribute].**
+
+[contribute]: https://github.com/cgcentral/lnagb.js/blob/master/CONTRIBUTING.md
+
+:stars: Super tip for reading the contributing guidelines and the wiki: **You
+can skim by only reading the section headings, text in bold, and tables.**
 
 Foreword
 --------
@@ -57,51 +65,28 @@ issue on GitHub, or e-mail to <novakcgx@protonmail.com>.
 [three]: https://threejs.org
 [revamp]: https://github.com/cgcentral/lnagb.js/milestone/1
 
-## In this wiki
+Table of contents
+-----------------
 
-1. [Download and installation](#download-and-installation)
-    1. [Getting started](#getting-started)
-    2. [Website, wiki & documentation](#website-wiki--documentation)
-2. [How lnagb.js works](#how-lnagbjs-works)
-3. [Development](#development)
-    1. [Introduction](#introduction)
-    2. [API designs](#api-designs)
+### The lnagb.js library
 
-### Download and installation
+- [How to download lnagb.js](How-to-download-lnagb.js)
+- [How to load lnagb.js](How-to-load-lnagb.js)
+- [Setting up for a Node project](Setting-up-for-a-Node-project)
 
-#### Getting started
+### The lnagb.js website
 
-[How to download lnagb.js](How-to-download-lnagb.js)  
-[How to load lnagb.js](How-to-load-lnagb.js)  
-[Setting up for a Node project](Setting-up-for-a-Node-project)  
-[How to build lnagb.js manually](How-to-build-lnagb.js-manually)
+- [How to download the website](How-to-download-the-website)
+- [How to download the wiki](How-to-download-the-wiki)
+- [How to compile the documentation manually](How-to-compile-the-documentation-manually)
 
-#### Website, wiki & documentation
+### For developers
 
-[How to download the lnagb.js website](How-to-download-the-lnagb.js-website)  
-[How to download the lnagb.js wiki](How-to-download-the-lnagb.js-wiki)  
-[How to compile the documentation manually](How-to-compile-the-documentation-manually)
+- [Components of the library](Components-of-the-library)
+- [Directory structure](Directory-structure)
+- [Library formats](Library-formats)
+- [How to build lnagb.js manually](How-to-build-lnagb.js-manually)
 
-### How lnagb.js works
+### For designers
 
-How lnagb.js encodes equations  
-How lnagb.js encodes matrices  
-How lnagb.js encodes vectors
-
-### Development
-
-#### Introduction
-
-[The lnagb.js ecosystem](The-lnagb.js-ecosystem)  
-[Components of lnagb.js](Components-of-lnagb.js)  
-[Library formats](Library-formats)  
-[Git branches](Git-branches)  
-[Workflow](Workflow)  
-[Directory structure](Directory-structure)
-
-#### API designs
-
-[Purposes of API designs](Purposes-of-API-designs)  
-[API design: Equations](API-design:-Equations)  
-[API design: Matrices](API-design:-Matrices)  
-[API design: Vectors](API-design:-Vectors)
+### For writers
