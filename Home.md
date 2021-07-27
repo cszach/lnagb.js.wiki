@@ -2,9 +2,9 @@
 
 ![](./img/lnagb.js/wordmark-pad.png)
 
-**lnagb.js** is a free, accessible, and educational linear algebra environment
-for math students, computer science students, and everyone who wants to study
-linear algebra or algorithms. **This wiki is intended for contributors**, but
+The lnagb.js project provides a free, accessible, and educational linear algebra 
+environment for math students, computer science students, and everyone who wants
+to study linear algebra or algorithms. **This wiki is for contributors**, but
 those who want to understand more are also welcomed. If you want to help us, you 
 have come to the right place! :raised_hands:
 
@@ -68,25 +68,32 @@ issue on GitHub, or e-mail to <novakcgx@protonmail.com>.
 Table of contents
 -----------------
 
-### The lnagb.js library
+### Setup
 
-- [How to download lnagb.js](How-to-download-lnagb.js)
-- [How to load lnagb.js](How-to-load-lnagb.js)
-- [Setting up for a Node project](Setting-up-for-a-Node-project)
+[How to download lnagb.js](How-to-download-lnagb.js)  
+[How to download the website](How-to-download-the-website)  
+[How to download the wiki](How-to-download-the-wiki)
 
-### The lnagb.js website
+### Try the library
 
-- [How to download the website](How-to-download-the-website)
-- [How to download the wiki](How-to-download-the-wiki)
-- [How to compile the documentation manually](How-to-compile-the-documentation-manually)
+[How to load the library](How-to-load-the-library)  
+[Performing some common linear algebra](Performing-some-common-linear-algebra)
 
 ### For developers
 
-- [Components of the library](Components-of-the-library)
-- [Directory structure](Directory-structure)
-- [Library formats](Library-formats)
-- [How to build lnagb.js manually](How-to-build-lnagb.js-manually)
+[Components of the library](Components-of-the-library)  
+[Directory structure](Directory-structure)  
+[Library formats](Library-formats)  
+[How to build lnagb.js](How-to-build-lnagb.js)  
+[How to compile the documentation](How-to-compile-the-documentation)
 
 ### For designers
 
 ### For writers
+
+Need more support?
+------------------
+
+- [Open a new issue](https://github.com/cgcentral/lnagb.js/issues/new/choose).
+- Mail to <novakcgx@protonmail.com> (the principal author's e-mail address).
+- Mail to <cgcentral@protonmail.com> (CGC's e-mail address).

@@ -1,24 +1,24 @@
-The lnagb.js library
---------------------
+Setup
+-----
 
-- [How to download lnagb.js](How-to-download-lnagb.js)
-- [How to load lnagb.js](How-to-load-lnagb.js)
-- [Setting up for a Node project](Setting-up-for-a-Node-project)
+[How to download lnagb.js](How-to-download-lnagb.js)  
+[How to download the website](How-to-download-the-website)  
+[How to download the wiki](How-to-download-the-wiki)
 
-The lnagb.js website
---------------------
+Try the library
+---------------
 
-- [How to download the website](How-to-download-the-website)
-- [How to download the wiki](How-to-download-the-wiki)
-- [How to compile the documentation manually](How-to-compile-the-documentation-manually)
+[How to load the library](How-to-load-the-library)  
+[Performing some common linear algebra](Performing-some-common-linear-algebra)
 
 For developers
 --------------
 
-- [Components of the library](Components-of-the-library)
-- [Directory structure](Directory-structure)
-- [Library formats](Library-formats)
-- [How to build lnagb.js manually](How-to-build-lnagb.js-manually)
+[Components of the library](Components-of-the-library)  
+[Directory structure](Directory-structure)  
+[Library formats](Library-formats)  
+[How to build lnagb.js](How-to-build-lnagb.js)  
+[How to compile the documentation](How-to-compile-the-documentation)
 
 For designers
 -------------
