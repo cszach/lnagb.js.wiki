@@ -1,7 +1,7 @@
 In most cases, it doesn't hurt to clone the whole repository using Git.
 
 ```shell
-git clone https://github.com/cgcentral/lnagb.js
+git clone https://github.com/cszach/lnagb.js
 ```
 
 The cloned repository has (almost) **everything**: the source code and compiled
@@ -13,7 +13,7 @@ If you want more choices, visit our [_Download_][download] page for various
 options for downloading lnagb.js, either the whole environment or certain parts
 of it.
 
-[download]: https://cgcentral.github.io/lnagb.js/download
+[download]: https://cszach.github.io/lnagb.js/download
 [download wiki]: How-to-download-the-lnagb.js-wiki
 
 Next steps

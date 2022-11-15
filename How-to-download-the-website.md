@@ -1,11 +1,10 @@
-[The lnagb.js website](https://cgcentral.github.io/lnagb.js/) has the
-comprehensive lnagb.js documentation. In case you want to save the website onto
-your computer (e.g. so that you can refer to the doc without an Internet
-connection), you can do so by cloning the `gh-pages` branch of the lnagb.js Git
-repository.
+[The lnagb.js website](https://cszach.github.io/lnagb.js/) has the comprehensive
+lnagb.js documentation. In case you want to save the website onto your computer
+(e.g. so that you can refer to the doc without an Internet connection), you can
+do so by cloning the `gh-pages` branch of the lnagb.js Git repository.
 
 ```shell
-git clone --single-branch -b gh-pages https://github.com/cgcentral/lnagb.js
+git clone --single-branch -b gh-pages https://github.com/cszach/lnagb.js
 ```
 
 > **Note**: You should clone the whole repository, because why not? :wink:

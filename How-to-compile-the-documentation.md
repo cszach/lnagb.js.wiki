@@ -14,7 +14,7 @@ we will compile the documentation in, so you can choose to clone the branch
 only...
 
 ```shell
-git clone --single-branch -b dev https://github.com/cgcentral/lnagb.js
+git clone --single-branch -b dev https://github.com/cszach/lnagb.js
 ```
 
 ...or clone the whole repository and then switch to the `dev` branch.
@@ -42,4 +42,4 @@ documentation, just run the command again, but it is recommended that you delete
 the `docs` folder before rebuilding.
 
 [1]: https://github.com/jsdoc2md/jsdoc-to-markdown
-[2]: https://cgcentral.github.io/lnagb.js/
+[2]: https://cszach.github.io/lnagb.js/

@@ -17,13 +17,13 @@ components of lnagb.js to import. For example, you can import the whole
 library...
 
 ```javascript
-import * as lnagbjs from 'https://cgcentral.github.io/lnagb.js/builds/lnagb.esm.js';
+import * as lnagbjs from 'https://cszach.github.io/lnagb.js/builds/lnagb.esm.js';
 ```
 
 ...or just the things you need...
 
 ```javascript
-import { LinearEquation, SystemOfLinearEquations, Matrix, AugmentedMatrix } from 'https://cgcentral.github.io/lnagb.js/builds/lnagb.esm.js';
+import { LinearEquation, SystemOfLinearEquations, Matrix, AugmentedMatrix } from 'https://cszach.github.io/lnagb.js/builds/lnagb.esm.js';
 ```
 
 Loading lnagb.js this way, you don't have to load the library in a separate
@@ -32,7 +32,7 @@ scripts that use lnagb.js.
 
 ```html
 <script type="module">
-    import * as lnagbjs from 'https://cgcentral.github.io/lnagb.js/builds/lnagb.esm.js';
+    import * as lnagbjs from 'https://cszach.github.io/lnagb.js/builds/lnagb.esm.js';
 
     // Start creating linear equations and solving them using matrices here...
 </script>
@@ -51,7 +51,7 @@ With the HTML `<script>` tag, you can load lnagb.js in the most classic way.
     <body>
         ...
 
-        <script src="https://cgcentral.github.io/lnagb.js/builds/lnagb.cjs"></script>
+        <script src="https://cszach.github.io/lnagb.js/builds/lnagb.cjs"></script>
         <script>
             ...
         </script>

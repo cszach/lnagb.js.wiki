@@ -11,7 +11,7 @@ have come to the right place! :raised_hands:
 **Before you read the wiki, it is important that you have read the
 [contributing guidelines][contribute].**
 
-[contribute]: https://github.com/cgcentral/lnagb.js/blob/master/CONTRIBUTING.md
+[contribute]: https://github.com/cszach/lnagb.js/blob/master/CONTRIBUTING.md
 
 :stars: Super tip for reading the contributing guidelines and the wiki: **You
 can skim by only reading the section headings, text in bold, and tables.**
@@ -21,14 +21,10 @@ Foreword
 
 _June 10, 2021_
 
-**lnagb.js** is the flagship project of the [Division of Mathematics][math] at
-the [Computer Graphics Central][cgc] (CGC). CGC is on a mission to study and
-make our discoveries of computer graphics and related subjects (such as linear
-algebra and artificial intelligence) available for free to everyone. Since
-2019, I have invested most of my time as a developer into building a completely
-free, accessible, and educational linear algebra environment. Thanks to a
-passion for computer science and explaining concepts in a simple language, as
-well as the opportunities I am fortunate to have had, I am still able to
+Since 2019, I have invested most of my time as a developer into building a
+completely free, accessible, and educational linear algebra environment. Thanks
+to a passion for computer science and explaining concepts in a simple language,
+as well as the opportunities I am fortunate to have had, I am still able to
 continue this project despite being the sole developer and contributor. It is my
 biggest project to date with the most commits (we recently reached 400 commits
 on June 6, 2021) and I don't think I will stop during my years ahead in
@@ -57,13 +53,11 @@ learning platform powered by the Web—which I am sure will benefit many student
 of linear algebra and computer science—but you will also get away with the
 knowledge and experience that will serve you well. This entire wiki is dedicated
 to you. If it is not enough to answer your questions, you can always open a new
-issue on GitHub, or e-mail to <novakcgx@protonmail.com>.
+issue on GitHub, or e-mail to <cszach@proton.me>.
 
-[math]: https://cgcentral.github.io/mathematics
-[cgc]: https://cgcentral.github.io
-[rewrite]: https://github.com/cgcentral/lnagb.js/commit/ace22bfa753a24235892fc47010a3418a733b399
+[rewrite]: https://github.com/cszach/lnagb.js/commit/ace22bfa753a24235892fc47010a3418a733b399
 [three]: https://threejs.org
-[revamp]: https://github.com/cgcentral/lnagb.js/milestone/1
+[revamp]: https://github.com/cszach/lnagb.js/milestone/1
 
 Table of contents
 -----------------
@@ -94,6 +88,5 @@ Table of contents
 Need more support?
 ------------------
 
-- [Open a new issue](https://github.com/cgcentral/lnagb.js/issues/new/choose).
-- Mail to <novakcgx@protonmail.com> (the principal author's e-mail address).
-- Mail to <cgcentral@protonmail.com> (CGC's e-mail address).
+- [Open a new issue](https://github.com/cszach/lnagb.js/issues/new/choose).
+- Mail to <cszach@protonmail.com> (the principal author's e-mail address).

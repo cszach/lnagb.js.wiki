@@ -16,7 +16,7 @@ In the past, the lnagb.js library was also distributed in UMD. Formal support
 for the format discontinued, but UMD downloads are still being offered on our 
 [_Download_][download] page.
 
-[download]: https://cgcentral.github.io/lnagb.js/download
+[download]: https://cszach.github.io/lnagb.js/download
 
 IIFE
 ----

@@ -10,7 +10,7 @@ the dependencies. Fire up the command line, and let's get started. :fire:
 1. Clone the repository.
 
 ```shell
-git clone https://github.com/cgcentral/lnagb.js.git
+git clone https://github.com/cszach/lnagb.js.git
 ```
 
 > Before cloning the repository, you would probably want to change the working
@@ -89,7 +89,7 @@ touch myCustomBuild.js
 ```
 
 Next, in the JavaScript file, use the `export` statement to define what you want
-your build to export. [This page](https://cgcentral.github.io/lnagb.js/docs) on
+your build to export. [This page](https://cszach.github.io/lnagb.js/docs) on
 our website has a list of every module of lnagb.js as well as what each of them
 is. Be sure to export from `src/index.js`. Here is an example.
 
